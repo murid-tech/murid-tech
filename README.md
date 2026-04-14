@@ -1,16 +1,28 @@
-## Hi there 👋
+# Привет, я Мурид
 
-<!--
-**murid-tech/murid-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Начинающий Python backend-разработчик с базой в информационной безопасности.
 
-Here are some ideas to get you started:
+## Обо мне
+- заканчиваю университет по специальности «Информационная безопасность»
+- изучаю Python и backend-разработку
+- работаю с PostgreSQL, SQL, aiogram
+- интересуюсь backend-разработкой и Telegram-ботами
+- ищу позицию junior Python / backend developer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Стек
+- Python
+- PostgreSQL
+- SQL
+- aiogram
+- FastAPI
+- Git
+- Linux basics
+
+## Проекты
+- Expense Tracker Bot
+- File Request Bot
+- FastAPI Task Manager
+
+## Контакты
+- Telegram: @mrd_qq
+- Email: muridinabdulhamidov@gmail.com
